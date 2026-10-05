@@ -1,4 +1,4 @@
-# Informal Meeting #1
+# Stand Up #1
 
 ## Process
 
