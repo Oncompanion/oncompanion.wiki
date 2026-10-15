@@ -8,7 +8,7 @@
 
 ![Oncompanion architecture overview](https://raw.githubusercontent.com/Oncompanion/Oncompanion/main/docs/architecture-overview.svg)
 
-The diagram of each feature and their explanation are in [docs/architecture.md](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture.md).
+The overview shows every part of the app in its layer. Each feature then has its own diagram which can be found, along with its explanation, in [docs/architecture.md](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture.md).
 
 ## Conventions
 
