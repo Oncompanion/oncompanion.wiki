@@ -27,4 +27,4 @@ All Scrum documents are on [STEVE](https://steve.dslab.org).
 
 ## APK
 
-[CI run with the M1 APK](https://github.com/Oncompanion/Oncompanion/actions/runs/38744378321): download `oncompanion-apk` from its *Artifacts* section.
+[CI run with the M1 APK](https://github.com/Oncompanion/Oncompanion/actions/runs/38778976907): download `oncompanion-apk` from its *Artifacts* section.
