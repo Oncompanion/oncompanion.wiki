@@ -14,8 +14,6 @@ The overview shows every part of the app in its layer. Each feature then has its
 
 Our conventions (architecture, code style, tests, branches, commits, pull requests and code reviews) are in [AGENTS.md](https://github.com/Oncompanion/Oncompanion/blob/main/AGENTS.md). They apply to humans and coding agents alike.
 
-The decisions behind them were made in our team meetings: [Stand-Up #1](Stand-Up-%231) (code review process, communication protocol for complex merges, branch naming, stand-up times, risks) and [Stand-Up #2](Stand-Up-%232) (PR template, commit conventions, review distribution).
-
 ## Scrum Master and Product Owner rotation
 
 | Sprint | Scrum Master | Product Owner |
@@ -25,9 +23,7 @@ The decisions behind them were made in our team meetings: [Stand-Up #1](Stand-Up
 | S3 | Antoine | Maxim |
 
 ## Scrum documents
-
-- Stand-ups: TODO: link to our stand-up minutes on Steve
-- Team Retrospectives: TODO: link to our Team Retrospective document on Steve
+All Scrum documents are on [STEVE](https://steve.dslab.org).
 
 ## APK
 
