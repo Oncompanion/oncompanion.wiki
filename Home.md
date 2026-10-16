@@ -2,7 +2,7 @@
 
 ## Figma
 
-[Figma, version M1](https://www.figma.com/design/LoQ2CmgkxNQhODegJmo7wd/oncompanion?node-id=0-1&t=SWeiH6Wph7YSeP1p-1)
+[Figma, version M1](https://www.figma.com/design/LoQ2CmgkxNQhODegJmo7wd/oncompanion?version-id=2410194097292984318&node-id=0-1&p=f&t=cwiUuLejFAYPKOo7-0)
 
 ## Architecture
 
