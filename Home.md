@@ -17,12 +17,13 @@ Our conventions (architecture, code style, tests, branches, commits, pull reques
 ## Scrum Master and Product Owner rotation
 
 | Sprint | Scrum Master | Product Owner |
-|---|---|---|
+|:---:|:---:|:---:|
 | S1 | Balthazar | Antoine |
 | S2 | Joe | Alexandre |
 | S3 | Antoine | Maxim |
 | S4 | Marya | Vladislav |
-| S5 | Alexandre | Joe
+| S5 | Alexandre | Joe |
+| S6 | Vladislav | Marya |
 
 ## Scrum documents
 All Scrum documents are on [STEVE](https://steve.dslab.org).
