@@ -2,7 +2,9 @@
 
 ## Figma
 
-[Figma, version M1](https://www.figma.com/design/LoQ2CmgkxNQhODegJmo7wd/oncompanion?version-id=2410194097292984318&node-id=0-1&p=f&t=cwiUuLejFAYPKOo7-0)
+[Figma, version M2](https://www.figma.com/design/LoQ2CmgkxNQhODegJmo7wd/oncompanion?version-id=2421064123725736825&node-id=1053-13&p=f): the M2 page groups the screens by patient and caregiver.
+
+Earlier milestones: [Figma, version M1](https://www.figma.com/design/LoQ2CmgkxNQhODegJmo7wd/oncompanion?version-id=2410194097292984318&node-id=0-1&p=f&t=cwiUuLejFAYPKOo7-0)
 
 ## Architecture
 
@@ -34,4 +36,6 @@ What people outside the team said when they tried the app, one entry per test: [
 
 ## APK
 
-[CI run with the M1 APK](https://github.com/Oncompanion/Oncompanion/actions/runs/38778976907): download `oncompanion-apk` from its *Artifacts* section.
+[M2 APK: oncompanion 0.2.2](https://github.com/Oncompanion/Oncompanion/releases/tag/v0.2.2): download `oncompanion-0.2.2.apk` from its *Assets* section. It was built and signed by the CI's [weekly release workflow](https://github.com/Oncompanion/Oncompanion/actions/workflows/release.yml), from a commit of `main` whose CI passed.
+
+Every release, the latest first, is on the [Releases page](https://github.com/Oncompanion/Oncompanion/releases).
