@@ -27,6 +27,10 @@ Our conventions (architecture, code style, tests, branches, commits, pull reques
 ## Scrum documents
 All Scrum documents are on [STEVE](https://steve.dslab.org).
 
+## User feedback
+
+What people outside the team said when they tried the app, one entry per test: [User feedback](User-feedback).
+
 ## APK
 
 [CI run with the M1 APK](https://github.com/Oncompanion/Oncompanion/actions/runs/38778976907): download `oncompanion-apk` from its *Artifacts* section.
