@@ -78,3 +78,25 @@ Notes from people outside the team who try the app for the first time.
 
 #### Events
 - Make it clearer that tapping "I'm registered" only shows the event in the planning. It does not register the user on the organizer's website. The current line explaining this is too small, and people don't read it.
+
+### Tester B: design student
+
+- **Tester profile:** design student, first time user
+- **Date:** 12.11.2026
+- **Run by:** Joe
+- **App version / device:** oncompanion-0.2.1 / Emulator (Pixel 10a API 37.0)
+- **Issues created:** None
+
+#### Profile
+- As this is an app primarily designed for cancer patients based in Geneva, ask the user for their preferred language (English or French), and add the possibility of using the app in French.
+
+#### Symptoms
+- When selected, the symptom buttons become wider because of the check that appears, which could cause them to jump lines. Symptom chips should be kept at a fixed size.
+
+#### Planning
+- When on a Sunday, switching to the next week should land on the next day (the Monday of the following week) rather than on the next Sunday.
+- Transitions from one week to the next should be smoother to the eye. 
+- The text "Nothing planned for this day" is shown to the caregiver even if the patient has an event planned on that day. The text suggests that the patient is free, so the caregiver could plan a visit on that day. Replace with something along the lines of "Nothing is shown today".
+
+#### Events
+- Show past events on the Event page in a dedicated "Past events" section.
