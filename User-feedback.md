@@ -85,7 +85,7 @@ Notes from people outside the team who try the app for the first time.
 - **Date:** 12.11.2026
 - **Run by:** Joe
 - **App version / device:** oncompanion-0.2.1 / Emulator (Pixel 10a API 37.0)
-- **Issues created:** None
+- **Issues created:** #478
 
 #### Profile
 - As this is an app primarily designed for cancer patients based in Geneva, ask the user for their preferred language (English or French), and add the possibility of using the app in French.
