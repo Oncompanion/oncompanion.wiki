@@ -100,3 +100,61 @@ Notes from people outside the team who try the app for the first time.
 
 #### Events
 - Show past events on the Event page in a dedicated "Past events" section.
+
+### Tester C: Computer science student
+
+- **Tester profile: computer science student, first time user**
+- **Date:** 19.11.2026
+- **Run by:** LimeeFox
+- **App version / device:** oncompanion-0.2.5 / Google Pixel 10a
+- **Issues created:** none yet
+
+#### Profile
+- As a caregiver, you can navigate to Profile > Edit and add a cancer type, even though you're not a a cancer patient.
+
+#### Symptoms
+- As a caregiver, when you're adding a symptom, it asks "when did you feel it" while logging a symptom not for themselves, but for their patient.
+- Tester C did not understand what the slider was until they clicked on it. They were expecting some default value (i.e: 0). When it says "not set" it's not quite clear what it is about.
+- The date & time field recomposes every time the system time changes (i.e: the user is on the add symptom screen for longer than 1 minute, the default "when did you start feeling it" time bumps by 1 minute. They were expecting it to be fixed at the moment the log was opened.
+- There's no way to edit or delete a prescription
+
+#### Planning
+- A horizontal line appears when switching weeks, that's bothering (visually)
+
+#### Prescriptions
+- As a caregiver, seeing "waiting for <patient's name>" you have to guess what that implies.
+
+#### Events
+- Nothing to note
+
+#### Other remarks
+- As a caregiver on the Overview page, why does it ask "how do you feel today" even though the user is not a patient, and viewing the care of another user?
+
+### Tester D: computer science intern
+
+- **Tester profile:** computer science intern, first time use
+- **Date:** 19.11.2026
+- **Run by:** LimeeFox
+- **App version / device:** Google Pixel 10 Pro
+- **Issues created:** none yet
+
+#### Profile
+- There was no way to go back from the "select your role" screen during onboarding
+- Is there a way to be both a caregiver and a patient?
+
+#### Symptoms
+- as a caregiver, it should not say "you" (i.e: your symptoms)
+- give a default value to the slider
+- there was no way to edit or delete a prescription
+
+#### Planning
+- Nothing to note
+
+#### Prescriptions
+- Nothing to note
+
+#### Events
+- Nothing to note
+
+#### Other remarks
+- The app is rather straightforward, simple to navigate and to understand the features.
