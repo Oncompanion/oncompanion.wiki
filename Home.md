@@ -26,6 +26,7 @@ Our conventions (architecture, code style, tests, branches, commits, pull reques
 | S4 | Marya | Vladislav |
 | S5 | Alexandre | Joe |
 | S6 | Vladislav | Marya |
+| S7 | Maxim | Balthazar |
 
 ## Scrum documents
 All Scrum documents are on [STEVE](https://steve.dslab.org).
