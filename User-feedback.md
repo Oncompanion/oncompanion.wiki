@@ -158,3 +158,30 @@ Notes from people outside the team who try the app for the first time.
 
 #### Other remarks
 - The app is rather straightforward, simple to navigate and to understand the features.
+
+### Tester E: Nurse specialized in oncology at the Ligue Genevoise Contre le Cancer
+
+- **Tester profile:** Nurse at the Ligue Genevoise Contre le Cancer, first time using the app
+- **Date:** 01.12.2026
+- **Run by:** Balthazar
+- **App version / device:** oncompanion-0.3.7 / Samsung Galaxy A17 5G
+- **Issues created:**
+
+#### Profile
+- A user needs to be able to be a patient as well as a caregiver -> a switch button big and visible
+
+#### Symptoms
+- Add symptoms, use the ePROMS symptoms list
+
+#### Planning
+- Nothing to note
+
+#### Prescriptions
+- Tested on a prescription, seemed to work correctly
+
+#### Events
+- Need to be able to share the events (many patient groups where they share events) 
+
+#### Other remarks
+- ...
+```
