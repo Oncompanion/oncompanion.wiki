@@ -28,8 +28,8 @@ Our conventions (architecture, code style, tests, branches, commits, pull reques
 | S6 | Vladislav | Marya |
 | S7 | Maxim | Balthazar |
 | S8 | Joe | Vladislav |
-| S9 | TBD | TBD | 
-| S10 | TBD | TBD |
+| S9 | Antoine | Alex | 
+| S10 | Balthazar | Antoine |
 
 ## Scrum documents
 All Scrum documents are on [STEVE](https://steve.dslab.org).
