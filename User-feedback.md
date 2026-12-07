@@ -165,7 +165,7 @@ Notes from people outside the team who try the app for the first time.
 - **Date:** 01.12.2026
 - **Run by:** Balthazar
 - **App version / device:** oncompanion-0.3.7 / Samsung Galaxy A17 5G
-- **Issues created:**
+- **Issues created:** #897
 
 #### Profile
 - A user needs to be able to be a patient as well as a caregiver -> a switch button big and visible
