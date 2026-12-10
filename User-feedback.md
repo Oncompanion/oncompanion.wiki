@@ -107,7 +107,7 @@ Notes from people outside the team who try the app for the first time.
 - **Date:** 19.11.2026
 - **Run by:** LimeeFox
 - **App version / device:** oncompanion-0.2.5 / Google Pixel 10a
-- **Issues created:** #21, #563, #590, #591, #695, #699, #700
+- **Issues created:** #342, #472, #563, #590, #591, #695, #699, #700
 
 #### Profile
 - As a caregiver, you can navigate to Profile > Edit and add a cancer type, even though you're not a a cancer patient.
@@ -136,7 +136,7 @@ Notes from people outside the team who try the app for the first time.
 - **Date:** 19.11.2026
 - **Run by:** LimeeFox
 - **App version / device:** Google Pixel 10 Pro
-- **Issues created:** #21, #563, #590, #700, #707
+- **Issues created:** #342, #472, #563, #590, #700, #707
 
 #### Profile
 - There was no way to go back from the "select your role" screen during onboarding
