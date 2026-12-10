@@ -95,7 +95,7 @@ Notes from people outside the team who try the app for the first time.
 
 #### Planning
 - When on a Sunday, switching to the next week should land on the next day (the Monday of the following week) rather than on the next Sunday.
-- Transitions from one week to the next should be smoother to the eye. 
+- Transitions from one week to the next should be smoother to the eye. *(Not planned: Planning was rebuilt and the week now changes without an animation.)*
 - The text "Nothing planned for this day" is shown to the caregiver even if the patient has an event planned on that day. The text suggests that the patient is free, so the caregiver could plan a visit on that day. Replace with something along the lines of "Nothing is shown today".
 
 #### Events
@@ -119,7 +119,7 @@ Notes from people outside the team who try the app for the first time.
 - There's no way to edit or delete a prescription
 
 #### Planning
-- A horizontal line appears when switching weeks, that's bothering (visually)
+- A horizontal line appears when switching weeks, that's bothering (visually) *(Not planned: Planning was rebuilt and the week now changes without an animation.)*
 
 #### Prescriptions
 - As a caregiver, seeing "waiting for <patient's name>" you have to guess what that implies.
