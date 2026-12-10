@@ -1,20 +1,37 @@
+<!-- Co-authored-by: Claude Code <noreply@anthropic.com> -->
+
 # Oncompanion wiki
 
 ## Figma
 
-[Figma, version M2](https://www.figma.com/design/LoQ2CmgkxNQhODegJmo7wd/oncompanion?version-id=2421064123725736825&node-id=1053-13&p=f): the M2 page groups the screens by patient and caregiver.
+[Figma, version M3](https://www.figma.com/design/LoQ2CmgkxNQhODegJmo7wd/oncompanion?version-id=2431392565534554803&node-id=1034-2&p=f): the M3 page groups every screen by feature, with its states (loading, empty, error, landscape, large text). New screens are drawn there before they are coded.
 
-Earlier milestones: [Figma, version M1](https://www.figma.com/design/LoQ2CmgkxNQhODegJmo7wd/oncompanion?version-id=2410194097292984318&node-id=0-1&p=f&t=cwiUuLejFAYPKOo7-0)
+Earlier milestones: [Figma, version M2](https://www.figma.com/design/LoQ2CmgkxNQhODegJmo7wd/oncompanion?version-id=2421064123725736825&node-id=1053-13&p=f) · [Figma, version M1](https://www.figma.com/design/LoQ2CmgkxNQhODegJmo7wd/oncompanion?version-id=2410194097292984318&node-id=0-1&p=f&t=cwiUuLejFAYPKOo7-0)
 
 ## Architecture
 
 ![Oncompanion architecture overview](https://raw.githubusercontent.com/Oncompanion/Oncompanion/main/docs/architecture-overview.svg)
 
-The overview shows every part of the app in its layer. Each feature then has its own diagram which can be found, along with its explanation, in [docs/architecture.md](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture.md).
+The overview shows every part of the app in its layer, and the two core flows: how a write works offline, and what a caregiver may see. Each feature then has its own diagram, with its explanation, in [docs/architecture.md](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture.md).
 
-## Conventions
+### The hard parts
 
-Our conventions (architecture, code style, tests, branches, commits, pull requests and code reviews) are in [AGENTS.md](https://github.com/Oncompanion/Oncompanion/blob/main/AGENTS.md). They apply to humans and coding agents alike.
+The [agent reference](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md) explains the parts that are hard to follow from the code alone. Start with:
+
+- [Offline mode](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md#offline-mode): what is saved on the phone, and what happens on reconnect.
+- [Care-circle access resolution](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md#care-circle-access-resolution): what a caregiver may see and change, checked by the app and by the Firestore rules.
+- [Firestore layout](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md#firestore-layout): where each piece of data lives.
+- [Caregiver notifications](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md#caregiver-notifications) and [Medication reminders](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md#medication-reminders).
+- [Prescription scan](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md#prescription-scan): from the camera to a prescription the patient checks.
+- [Shared hospital search proxy](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md#shared-hospital-search-proxy) and its [client side](https://github.com/Oncompanion/Oncompanion/blob/main/docs/hospital-proxy-client.md).
+
+## How to contribute
+
+How to get from an idea to a merged pull request (setup, issues, branches, commits, checks, pull requests and reviews) is in [CONTRIBUTING.md](https://github.com/Oncompanion/Oncompanion/blob/main/CONTRIBUTING.md). Every rule behind it is in [AGENTS.md](https://github.com/Oncompanion/Oncompanion/blob/main/AGENTS.md), for humans and coding agents alike, and the design rules are in [DESIGN.md](https://github.com/Oncompanion/Oncompanion/blob/main/DESIGN.md).
+
+## Agentic workflow
+
+How we work with AI agents, from an issue to a merged pull request: [docs/ai-workflow.md](https://github.com/Oncompanion/Oncompanion/blob/main/docs/ai-workflow.md). It covers the tools we use, what the agent reads, each step of the workflow, how AI is credited, what an agent must not do, and prompts that work.
 
 ## Scrum Master and Product Owner rotation
 
@@ -28,7 +45,7 @@ Our conventions (architecture, code style, tests, branches, commits, pull reques
 | S6 | Vladislav | Marya |
 | S7 | Maxim | Balthazar |
 | S8 | Joe | Vladislav |
-| S9 | Antoine | Alex | 
+| S9 | Antoine | Alexandre |
 | S10 | Balthazar | Antoine |
 
 ## Scrum documents
@@ -36,10 +53,12 @@ All Scrum documents are on [STEVE](https://steve.dslab.org).
 
 ## User feedback
 
-What people outside the team said when they tried the app, one entry per test: [User feedback](User-feedback).
+What people outside the team said when they tried the app, one entry per test, with the issues each remark became: [User feedback](User-feedback).
 
 ## APK
 
-[M2 APK: oncompanion 0.2.4](https://github.com/Oncompanion/Oncompanion/releases/tag/v0.2.4): download `oncompanion-0.2.4.apk` from its *Assets* section. It was built and signed by the CI's [weekly release workflow](https://github.com/Oncompanion/Oncompanion/actions/workflows/release.yml), from a commit of `main` whose CI passed.
+[M3 APK: oncompanion 0.3.10](https://github.com/Oncompanion/Oncompanion/releases/tag/v0.3.10): download `oncompanion-0.3.10.apk` from its *Assets* section. It was built and signed by the CI's [weekly release workflow](https://github.com/Oncompanion/Oncompanion/actions/workflows/release.yml), from a commit of `main` whose CI passed.
 
-Every release, the latest first, is on the [Releases page](https://github.com/Oncompanion/Oncompanion/releases).
+[Download the newest APK](https://github.com/Oncompanion/oncompanion/releases/latest/download/oncompanion.apk): this link always gives the latest release.
+
+Earlier milestones: [M2 APK: oncompanion 0.2.4](https://github.com/Oncompanion/Oncompanion/releases/tag/v0.2.4). Every release, the latest first, is on the [Releases page](https://github.com/Oncompanion/Oncompanion/releases).
