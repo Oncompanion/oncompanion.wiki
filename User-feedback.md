@@ -50,7 +50,7 @@ Notes from people outside the team who try the app for the first time.
 - **Date:** 12.11.2026
 - **Run by:** Balthazar
 - **App version / device:** oncompanion-0.2.1 / Redmi Note 9S
-- **Issues created:** #489, #541, #543, #544, #545, #555, #574, #696, #697, #698, #701, #702, #703, #704, #705
+- **Issues created:** #489, #541, #543, #544, #545, #555, #574, #696, #697, #698, #701, #702, #703, #704, #705, #986, #988, #989, #990, #991
 
 #### Profile
 - Allow more than one cancer per profile.
@@ -85,7 +85,7 @@ Notes from people outside the team who try the app for the first time.
 - **Date:** 12.11.2026
 - **Run by:** Joe
 - **App version / device:** oncompanion-0.2.1 / Emulator (Pixel 10a API 37.0)
-- **Issues created:** #478, #510, #594, #694, #706
+- **Issues created:** #478, #510, #594, #694, #706, #985
 
 #### Profile
 - As this is an app primarily designed for cancer patients based in Geneva, ask the user for their preferred language (English or French), and add the possibility of using the app in French.
@@ -136,7 +136,7 @@ Notes from people outside the team who try the app for the first time.
 - **Date:** 19.11.2026
 - **Run by:** LimeeFox
 - **App version / device:** Google Pixel 10 Pro
-- **Issues created:** #342, #472, #563, #590, #700, #707
+- **Issues created:** #342, #472, #563, #590, #700, #707, #987
 
 #### Profile
 - There was no way to go back from the "select your role" screen during onboarding
@@ -165,7 +165,7 @@ Notes from people outside the team who try the app for the first time.
 - **Date:** 01.12.2026
 - **Run by:** Balthazar
 - **App version / device:** oncompanion-0.3.7 / Samsung Galaxy A17 5G
-- **Issues created:** #897
+- **Issues created:** #897, #987, #992
 
 #### Profile
 - A user needs to be able to be a patient as well as a caregiver -> a switch button big and visible
