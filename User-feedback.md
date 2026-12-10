@@ -50,7 +50,7 @@ Notes from people outside the team who try the app for the first time.
 - **Date:** 12.11.2026
 - **Run by:** Balthazar
 - **App version / device:** oncompanion-0.2.1 / Redmi Note 9S
-- **Issues created:** #489, #541, #543, #544, #545, #555, #574, #696, #697, #698, #701, #702, #703, #704, #705, #986, #988, #989, #990, #991
+- **Issues created:** #489, #541, #543, #544, #545, #555, #574, #697, #698, #701, #702, #703, #704, #705, #986, #988, #989, #990, #991
 
 #### Profile
 - Allow more than one cancer per profile.
