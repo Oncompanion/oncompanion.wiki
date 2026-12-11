@@ -72,7 +72,7 @@ What people outside the team said when they tried the app, one entry per test, w
 
 ## APK
 
-[M3 APK: oncompanion 0.3.10](https://github.com/Oncompanion/Oncompanion/releases/tag/v0.3.10): download `oncompanion-0.3.10.apk` from its *Assets* section. It was built and signed by the CI's [weekly release workflow](https://github.com/Oncompanion/Oncompanion/actions/workflows/release.yml), from a commit of `main` whose CI passed.
+[M3 APK: oncompanion 0.3.11](https://github.com/Oncompanion/Oncompanion/releases/tag/v0.3.11): download `oncompanion-0.3.11.apk` from its *Assets* section. It was built and signed by the CI's [weekly release workflow](https://github.com/Oncompanion/Oncompanion/actions/workflows/release.yml), from a commit of `main` whose CI passed.
 
 [Download the newest APK](https://github.com/Oncompanion/oncompanion/releases/latest/download/oncompanion.apk): this link always gives the latest release.
 
