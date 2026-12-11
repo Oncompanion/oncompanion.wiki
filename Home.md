@@ -25,6 +25,17 @@ The [agent reference](https://github.com/Oncompanion/Oncompanion/blob/main/docs/
 - [Prescription scan](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md#prescription-scan): from the camera to a prescription the patient checks.
 - [Shared hospital search proxy](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md#shared-hospital-search-proxy) and its [client side](https://github.com/Oncompanion/Oncompanion/blob/main/docs/hospital-proxy-client.md).
 
+### Why it's built this way
+
+Choices that can surprise a newcomer, each with its reasons in the agent reference:
+
+- **No local database**: Firestore's own cache is the offline store, so every write is saved on the phone first and synced when the connection returns ([Offline mode](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md#offline-mode)).
+- **A prescription is one document** that holds its medications, so it is saved, replaced or deleted in a single write and never half known on an offline phone ([Firestore layout](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md#firestore-layout)).
+- **The app never guesses a role**: if the profile can't be read, it asks the user to check their account instead of opening a patient's screens ([Account startup](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md#account-startup)).
+- **A caregiver's forms follow the patient's permissions live**, and drop their draft when access is taken away ([Caregiver edit sessions](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md#caregiver-edit-sessions)).
+- **Hospital search goes through our own Cloud Function**, which checks sign-in and App Check before calling the search provider ([Shared hospital search proxy](https://github.com/Oncompanion/Oncompanion/blob/main/docs/architecture-agent-reference.md#shared-hospital-search-proxy)).
+- **Not a medical device**: the app organizes care and never diagnoses or changes a treatment, and anything it drafts is saved only once the user has checked it ([AGENTS.md, Project context](https://github.com/Oncompanion/Oncompanion/blob/main/AGENTS.md#project-context)).
+
 ## How to contribute
 
 How to get from an idea to a merged pull request (setup, issues, branches, commits, checks, pull requests and reviews) is in [CONTRIBUTING.md](https://github.com/Oncompanion/Oncompanion/blob/main/CONTRIBUTING.md). Every rule behind it is in [AGENTS.md](https://github.com/Oncompanion/Oncompanion/blob/main/AGENTS.md), for humans and coding agents alike, and the design rules are in [DESIGN.md](https://github.com/Oncompanion/Oncompanion/blob/main/DESIGN.md).
@@ -33,7 +44,11 @@ How to get from an idea to a merged pull request (setup, issues, branches, commi
 
 How we work with AI agents, from an issue to a merged pull request: [docs/ai-workflow.md](https://github.com/Oncompanion/Oncompanion/blob/main/docs/ai-workflow.md). It covers the tools we use, what the agent reads, each step of the workflow, how AI is credited, what an agent must not do, and prompts that work.
 
-## Scrum Master and Product Owner rotation
+## How the team works
+
+Work is planned on the [Scrum board](https://github.com/orgs/Oncompanion/projects/1). Each user story is a sub-issue of its epic, and a story's tasks are sub-issues of the story. A task moves through the columns as the work does: Product Backlog → Sprint Backlog → In Development → In review (once its pull request is open) → Done. Each item has its board fields (nature, priority, area, and for a task an estimate, an assignee and, once closed, the time it took). The rules are in AGENTS.md: [Issues and the Scrum board](https://github.com/Oncompanion/Oncompanion/blob/main/AGENTS.md#issues-and-the-scrum-board), [Commits](https://github.com/Oncompanion/Oncompanion/blob/main/AGENTS.md#commits), [Pull requests](https://github.com/Oncompanion/Oncompanion/blob/main/AGENTS.md#pull-requests) and [Reviews](https://github.com/Oncompanion/Oncompanion/blob/main/AGENTS.md#reviews).
+
+### Scrum Master and Product Owner rotation
 
 | Sprint | Scrum Master | Product Owner |
 |:---:|:---:|:---:|
@@ -48,7 +63,7 @@ How we work with AI agents, from an issue to a merged pull request: [docs/ai-wor
 | S9 | Antoine | Alexandre |
 | S10 | Balthazar | Antoine |
 
-## Scrum documents
+### Scrum documents
 All Scrum documents are on [STEVE](https://steve.dslab.org).
 
 ## User feedback
